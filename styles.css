@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(https://img.freepik.com/free-photo/high-angle-view-laptop-stationeries-blue-background_23-2147880456.jpg);
+    display: flex;
+    background-size: cover;
+    justify-content: left;
+    align-items: left;
+    height: 100vh;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+/*body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: url('path/to/your/background-image.jpg') no-repeat center center fixed;
+    background-size: cover; /* Ensure the image covers the entire background */
+
+.form-wrapper {
+    width: 100%;
+    max-width: 1300px; /* Adjusted max width for the form container */
+   margin-left: 10px;
+    margin-top: 10px;
+}
+
+.header {
+    background-color: #127adc;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px 8px 0 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+
+
+
+.container {
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: flex;
+   /* flex-wrap: wrap;  Allow items to wrap to new line if needed */
+    margin-bottom: 1px;
+}
+
+.form-group {
+    flex: 1;
+    margin-right: 10px;
+    min-width: 200px; /* Ensures a minimum width for responsiveness */
+}
+
+.form-group:last-child {
+    margin-right: 0;
+}
+
+/* New CSS to make Name and Email fields side by side */
+.half-width {
+    flex: 1;
+    margin-right: 10px;
+}
+
+.half-width:last-child {
+    margin-right: 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+
+.container {
+    background: #c9e6fa;
+    padding: 20px;
+   
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+
+
+input, select, textarea {
+    width: 100%; /* Adjusted width to 80% of the parent container */
+    max-width: 450px; /* Set a maximum width to prevent it from becoming too wide */
+    padding: 20px;
+    margin-bottom: 5px; /* Adjusted for spacing */
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    
+        font-size: 25px; /* Adjust this value to your desired font size */
+    
+}
+
+textarea {
+    margin-bottom: 15px; /* Larger margin for textarea */
+    font-size: 25px;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    border: 10px;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.error {
+    color: red;
+    font-size: 0.875em;
+    display: block;
+    margin-top: 5px;
+}
+
+
+
